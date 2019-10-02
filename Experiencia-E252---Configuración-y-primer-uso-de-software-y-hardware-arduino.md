@@ -1,8 +1,12 @@
 # Resumen
 # Cómo funciona un LED
 ## Diodos
+Se le llama a un dispositivo de dos terminales que permite la circulación de la corriente eléctrica en un solo sentido, y bloqueando el paso si circula en el sentido contrario, esto logra que se pueda dar su funcionamiento como polarizadores de sus correspondientes salidas, sea como directa (a favor de la corriente) e indirecta (en contra de la corriente). Otro uso de los mismo es que tienen una función cómo rectificadores al transformar la corriente que circula a través de ellos de alterna a continua.
+> Un diodo es un dispositivo semiconductor que actúa esencialmente como un interruptor unidireccional para la corriente. Permite que la corriente fluya en una dirección, pero no permite a la corriente fluir en la dirección opuesta. (1)
 ## LED's
+Llamados así por la sigla de su nombre en inglés _light emitting diode_, y cómo el mismo lo indica son diodos que actúan como resistencias semi-conductoras que emiten luz al ser atravesadas por una corriente.
 # Errores de compatibilidad
+Los errores generados en la conexión de la placa arduino con el computador, tienen lugar por un error en los controladores asignados al puerto en que la placa está conectada, de modo que se requiere de una actualización del mismo controlador, una versión específica o un complemento para poder darle uso a través del software de arduino.
 # Códigos para arduino
 ## Código Blink y Loop
 <pre><code>int led=13;
