@@ -13,7 +13,10 @@ Se le llama a un dispositivo de dos terminales que permite la circulación de la
 ## LED's
 Llamados así por la sigla de su nombre en inglés _light emitting diode_, y cómo el mismo lo indica son diodos que actúan como resistencias semi-conductoras que emiten luz al ser atravesadas por una corriente.
 # Códigos para arduino
+Para este caso se trabajará con una orden básico de arduino llamado blink, que consiste en energizar una salida de las disponibles en la placa de arduino por un tiempo determinado y luego desenergizarla por un tiempo determinado, al ser común esta orden con el trabajo en led's y el efecto es encender y apagar una luz, se le llama blink o parpadeo.
 ## Código Blink y Loop
+La función de un código blink, es entregar y quitar energía a un puerto una sola vez, para poder determinar o apreciar efectivamente el efecto del blink o de cualquier código en general es que se le da la orden de repetirse indefinidamente, es decir un bucle, dicho bucle es llamado en el lenguaje de arduino por la palabra bucle en inglés "loop"; de modo que al darle la orden del blink al arduino bajo el comando loop, lo que se logra es que el parpadeo se repita hasta que se le de una orden distinta al arduino o que en su defecto se le acabe la energía a la placa.
+En el párrafo siguiente se ilustra un ejemplo de como se trabajaría la situación antes descrita, para dicho
 <pre><code>int led=13;
 void setup() {
   // put your setup code here, to run once:
