@@ -16,20 +16,24 @@ Llamados así por la sigla de su nombre en inglés _light emitting diode_, y có
 Para este caso se trabajará con una orden básico de arduino llamado blink, que consiste en energizar una salida de las disponibles en la placa de arduino por un tiempo determinado y luego desenergizarla por un tiempo determinado, al ser común esta orden con el trabajo en led's y el efecto es encender y apagar una luz, se le llama blink o parpadeo.
 ## Código Blink y Loop
 La función de un código blink, es entregar y quitar energía a un puerto una sola vez, para poder determinar o apreciar efectivamente el efecto del blink o de cualquier código en general es que se le da la orden de repetirse indefinidamente, es decir un bucle, dicho bucle es llamado en el lenguaje de arduino por la palabra bucle en inglés "loop"; de modo que al darle la orden del blink al arduino bajo el comando loop, lo que se logra es que el parpadeo se repita hasta que se le de una orden distinta al arduino o que en su defecto se le acabe la energía a la placa.
-En el párrafo siguiente se ilustra un ejemplo de como se trabajaría la situación antes descrita, para dicho
+
+En el párrafo siguiente se ilustra un ejemplo de como se trabajaría la situación antes descrita, donde en el primer bloque del código se definen las variables de salida para que la placa de arduino pueda identificar las salidas a utilizar, y en el segundo bloque se hace mención de la función loop, se hace uso de os comandos "digitalWrite" que son para sobreescribir la información en el momento, es decir le está forzando a cambiar el estado de la señal de salida, las palabras "HIGH" y "LOW" son llamadas palabras reservadas, que dan la orden de energizar hasta el máximo valor posible, y hasta el mínimo posible respectivamente; finalmente el comando "delay" se utiliza para mantener un estado de la señal por un tiempo determinado, en el paréntesis se indica la cantidad de milisegundos que se atrasará la siguiente orden, de no estar este delay, el tiempo entre ordenes será el mínimo posible, que es de un milisegundo.
 <pre><code>int led=13;
 void setup() {
-  // put your setup code here, to run once:
+  // Definición de variables de salida
   pinMode(led,OUTPUT);
 }
 void loop() {
-  // put your main code here, to run repeatedly:
+  // Código a por ser insertado en el bucle
   digitalWrite(led, HIGH);
   delay(1000);
   digitalWrite(led, LOW);
   delay(1500);
 }</code></pre>
-## Código Blink,Loop y For
+## Código Blink, Loop y For
+Existe otro tipo de bucle llamado "for" que corresponde a un bucle con una cantidad de ciclos de repetición determinados, y dicha cantidad es definida por el usuario.
+
+Igual que en el caso anterior, en el primer bloque se definen las variables a utilizarse para el código; y en el segundo el bucle for se define adentro de un loop, y en el interior se definen entre paréntesis como un símil de un contador la variable que define el ciclo for. En orden adentro del paréntesis se le asigna un valor arbitrario a una variable auxiliar como "int j=1", a través de ";" luego se define el límite superior hasta el que se planea llegar como "j<=11" luego a través de una separación nuevamente, se define el paso de la variable en este caso "j++" es un equivalente de "j=j+1". El resto del código es independiente del tipo de bucle que se esté llamando.
 <pre><code>void setup() {
   pinMode(LED_BUILTIN, OUTPUT);
 }
