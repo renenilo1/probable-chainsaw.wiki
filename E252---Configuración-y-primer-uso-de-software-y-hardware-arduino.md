@@ -13,10 +13,14 @@ Se le llama a un dispositivo de dos terminales que permite la circulación de la
 ## LED's
 Llamados así por la sigla de su nombre en inglés _light emitting diode_, y cómo el mismo lo indica son diodos que actúan como resistencias semi-conductoras que emiten luz al ser atravesadas por una corriente. En general el voltaje promedio de un LED común oscila entre los 1.7 y 3.3 [Volts] a una corriente recomendada de 10 [mA] lo que implica por cálculo simple de potencia eléctrica (producto entre corriente y voltaje) un potencia que oscila desde los 17 a 33 [mW].
 
-![Diagrama de un LED](https://i.pinimg.com/originals/11/bc/ed/11bced2c812eed180da3dc6fa7974ef9.png)
+![Diagrama de un LED.](https://i.pinimg.com/originals/11/bc/ed/11bced2c812eed180da3dc6fa7974ef9.png)
 
 # Objetivo de los códigos
 Para este caso se trabajarán con una orden básica de arduino llamado blink, que consiste en energizar una salida de las disponibles en la placa de arduino por un tiempo determinado y luego desenergizarla por un tiempo determinado, al ser común esta orden con el trabajo en led's y el efecto es encender y apagar una luz, se le llama blink o parpadeo.
+
+El circuito para el que se trabajarán dichos códigos, es el presentado en la siguiente figura. Donde la fuente electro magnética es suplida por la placa de arduino en su polo positivo y el negativo a través del contacto a tierra (GND) de la misma, el diodo presente es el LED correspondiente, y la resistencia en el circuito está dispuesta para no provocar un exceso de corriente sobre el LED, y que este no se rompa.
+
+![Diagrama del circuito a construir en la experiencia.](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Circuito_LED.svg/200px-Circuito_LED.svg.png)
 ## Código Blink y Loop
 La función de un código blink, es entregar y quitar energía a un puerto una sola vez, para poder determinar o apreciar efectivamente el efecto del blink o de cualquier código en general es que se le da la orden de repetirse indefinidamente, es decir un bucle, dicho bucle es llamado en el lenguaje de arduino por la palabra bucle en inglés "loop"; de modo que al darle la orden del blink al arduino bajo el comando loop, lo que se logra es que el parpadeo se repita hasta que se le de una orden distinta al arduino o que en su defecto se le acabe la energía a la placa.
 
@@ -33,7 +37,9 @@ void loop() {
   digitalWrite(led, LOW);
   delay(1500);
 }</code></pre>
-[Repositorio código blink y loop](https://github.com/renenilo1/probable-chainsaw/blob/master/bucleLoop-Blink.ino)
+
+[Código blink con loop infinito en repositorio.](https://github.com/renenilo1/probable-chainsaw/blob/master/bucleLoop-Blink.ino)
+
 ## Código Blink, Loop y For
 Existe otro tipo de bucle llamado "for" que corresponde a un bucle con una cantidad de ciclos de repetición determinados, y dicha cantidad es definida por el usuario.
 
@@ -51,6 +57,9 @@ void loop() {
   }
 }
 </code></pre>
-[Repositorio código blink y for](https://github.com/renenilo1/probable-chainsaw/blob/master/bucleFor-Blink.ino)
+[Código blink con bucle for en repositorio.](https://github.com/renenilo1/probable-chainsaw/blob/master/bucleFor-Blink.ino)
 # Errores de compatibilidad
 Los errores generados en la conexión de la placa arduino con el computador, tienen lugar por un error en los controladores asignados al puerto en que la placa está conectada, de modo que se requiere de una actualización del mismo controlador, una versión específica o un complemento para poder darle uso a través del software de arduino.
+
+# Conclusiones
+Los objetivos de la experiencia son la familiarización de estudiantes con elementos sencillos de trabajo para la confección de un circuito simple y establecer un control sobre este mediante el software arduino, dichos objetivos se cumplen en la medida que los códigos en cuestión permiten la realización de los códigos para un blink con los bucles correspondientes.
