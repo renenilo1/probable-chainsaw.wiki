@@ -11,9 +11,12 @@ Lograr un primer acercamiento al alumno a la tecnología de software y hardware 
 Se le llama a un dispositivo de dos terminales que permite la circulación de la corriente eléctrica en un solo sentido, y bloqueando el paso si circula en el sentido contrario, esto logra que se pueda dar su funcionamiento como polarizadores de sus correspondientes salidas, sea como directa (a favor de la corriente) e indirecta (en contra de la corriente). Otro uso de los mismo es que tienen una función cómo rectificadores al transformar la corriente que circula a través de ellos de alterna a continua.
 > Un diodo es un dispositivo semiconductor que actúa esencialmente como un interruptor unidireccional para la corriente. Permite que la corriente fluya en una dirección, pero no permite a la corriente fluir en la dirección opuesta. (1)
 ## LED's
-Llamados así por la sigla de su nombre en inglés _light emitting diode_, y cómo el mismo lo indica son diodos que actúan como resistencias semi-conductoras que emiten luz al ser atravesadas por una corriente.
-![Diagrama simplificado de un LED](https://i.pinimg.com/originals/11/bc/ed/11bced2c812eed180da3dc6fa7974ef9.png)
-Para este caso se trabajará con una orden básico de arduino llamado blink, que consiste en energizar una salida de las disponibles en la placa de arduino por un tiempo determinado y luego desenergizarla por un tiempo determinado, al ser común esta orden con el trabajo en led's y el efecto es encender y apagar una luz, se le llama blink o parpadeo.
+Llamados así por la sigla de su nombre en inglés _light emitting diode_, y cómo el mismo lo indica son diodos que actúan como resistencias semi-conductoras que emiten luz al ser atravesadas por una corriente. En general el voltaje promedio de un LED común oscila entre los 1.7 y 3.3 [Volts] a una corriente recomendada de 10 [mA] lo que implica por cálculo simple de potencia eléctrica (producto entre corriente y voltaje) un potencia que oscila desde los 17 a 33 [mW].
+
+![Diagrama de un LED](https://i.pinimg.com/originals/11/bc/ed/11bced2c812eed180da3dc6fa7974ef9.png)
+
+# Objetivo de los códigos
+Para este caso se trabajarán con una orden básica de arduino llamado blink, que consiste en energizar una salida de las disponibles en la placa de arduino por un tiempo determinado y luego desenergizarla por un tiempo determinado, al ser común esta orden con el trabajo en led's y el efecto es encender y apagar una luz, se le llama blink o parpadeo.
 ## Código Blink y Loop
 La función de un código blink, es entregar y quitar energía a un puerto una sola vez, para poder determinar o apreciar efectivamente el efecto del blink o de cualquier código en general es que se le da la orden de repetirse indefinidamente, es decir un bucle, dicho bucle es llamado en el lenguaje de arduino por la palabra bucle en inglés "loop"; de modo que al darle la orden del blink al arduino bajo el comando loop, lo que se logra es que el parpadeo se repita hasta que se le de una orden distinta al arduino o que en su defecto se le acabe la energía a la placa.
 
