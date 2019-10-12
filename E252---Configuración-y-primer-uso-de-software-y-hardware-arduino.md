@@ -33,6 +33,7 @@ void loop() {
   digitalWrite(led, LOW);
   delay(1500);
 }</code></pre>
+[Repositorio código blink y loop](https://github.com/renenilo1/probable-chainsaw/blob/master/bucleLoop-Blink.ino)
 ## Código Blink, Loop y For
 Existe otro tipo de bucle llamado "for" que corresponde a un bucle con una cantidad de ciclos de repetición determinados, y dicha cantidad es definida por el usuario.
 
@@ -50,5 +51,6 @@ void loop() {
   }
 }
 </code></pre>
+[Repositorio código blink y for](https://github.com/renenilo1/probable-chainsaw/blob/master/bucleFor-Blink.ino)
 # Errores de compatibilidad
 Los errores generados en la conexión de la placa arduino con el computador, tienen lugar por un error en los controladores asignados al puerto en que la placa está conectada, de modo que se requiere de una actualización del mismo controlador, una versión específica o un complemento para poder darle uso a través del software de arduino.
