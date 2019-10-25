@@ -21,8 +21,7 @@ Familiarizar a los alumnos con el funcionamiento interno de  actuadores y sensor
 # Circuito a construir
 
 # Código para el funcionamiento del circuito
-
-`long dis;
+<pre><code>long dis;
 long tiem;
 int led1 = 11;
 void setup( ){
@@ -49,4 +48,6 @@ Serial.println("LA DISTANCIA MEDIDA ES:");
 Serial.println(dis);
 Serial.println("cm");
 delay(500);
-}`
+}<\code><\pre>
+# Dificultades y eventualidades 
+# Conclusiones
