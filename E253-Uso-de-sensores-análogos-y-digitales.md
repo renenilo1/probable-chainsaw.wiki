@@ -19,7 +19,9 @@ Familiarizar a los alumnos con el funcionamiento interno de  actuadores y sensor
 ## Motor de corriente continua 
 
 # Circuito a construir
-![Diagrama del conjunto motor-led-sensor](https://prnt.sc/po7tpz)
+
+![Diagrama del conjunto motor-sensor con LED y pulsador](https://scontent.flim5-4.fna.fbcdn.net/v/t1.15752-9/73475217_835788556824576_7455355831857446912_n.png?_nc_cat=106&_nc_oc=AQmSnpCQmwzuYcnNKLmZhIBJfxprb_8ucxPIC2XhA4y6IP8c80EQEALacnWv4O1kmos&_nc_ht=scontent.flim5-4.fna&oh=98e8443f4ec850807d1df83a021dea15&oe=5E5E1A70)
+
 # Código para el funcionamiento del circuito
 <pre><code>long dis;
 long tiem;
