@@ -25,8 +25,12 @@ Corresponde a un sensor que emite una señal sónica inaudible, que entrega como
 
 Este sensor tiene un rango de sensibilidad cercana a los 3 [mm] que puede variar de acuerdo a la calidad entregada por el fabricante, y funciona en un rango cónico que se abre en 15° y de 2 hasta 400 [cm] de distancia máxima desde el sensor. Funciona con una corriente de 15 [mA] y 5 [Vcc].
 ## Motor de corriente continua 
+Corresponde a un motor rotatorio pequeño que funciona a 5 [Vcc] con sentido de rotación invertible a través de la reversión de la polaridad entre los contactos que lo conectan a la fuente de poder correspondiente.
 
 # Circuito a construir
+El circuito a ensamblar corresponde a un conjunto que opere a un actuador a través de un sensor como mínimo, para el caso en particular, corresponde a un sensor de posición que a medida que se le acerca un objeto interrumpe la señal eléctrica, que se utilizará junto a un LED para hacer un símil de un conjunto de funcionamiento de un motor, en el cual si algo o alguien se aproxima más de un límite específico al motor este se detiene, el LED actúa como un indicador de que el sistema está en funcionamiento, y el pulsador como un paro de emergencia temporal, debido a que se encuentra en posición de interrumpir el circuito completo del actuador.
+
+
 ![Diagrama del conjunto sensor-motor con LED y pulsador](https://scontent.flim5-4.fna.fbcdn.net/v/t1.15752-9/73475217_835788556824576_7455355831857446912_n.png?_nc_cat=106&_nc_oc=AQmSnpCQmwzuYcnNKLmZhIBJfxprb_8ucxPIC2XhA4y6IP8c80EQEALacnWv4O1kmos&_nc_ht=scontent.flim5-4.fna&oh=98e8443f4ec850807d1df83a021dea15&oe=5E5E1A70)
 # Código para el funcionamiento del circuito
 <pre><code>long dis;
