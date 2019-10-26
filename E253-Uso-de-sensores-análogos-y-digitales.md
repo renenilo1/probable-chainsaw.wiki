@@ -17,7 +17,7 @@ Familiarizar a los alumnos con el funcionamiento interno de  actuadores y sensor
 El objetivo principal de la programación a través de arduino es ayudar en la automatización de un proceso, este proceso puede ser de carácter digital o físico, de los cuales nos centraremos en el último. En palabras simples, dichos procesos tienen la cualidad de requerir usualmente de un actuador o un dispositivo que realice una acción una vez que se le da la orden, y dicha orden puede ser emitida a través de un procedimiento interno del computador (también puede ser PLC, arduino, etc.) o también puede ser emitida a través de una señal de entrada, y dicha señal de entrada puede entenderse como un pulsador o botón, o una señal emitida por un sensor, un sensor que capta información la envía a un convertidos análogo-digital, y dicha información es interpretada por un computador para dar la orden correspondiente.
 En síntesis, un actuador es un dispositivo que efectúa una orden, y un sensor un dispositivo que captura información.
 
-De los dispositivos disponibles, los utilizados para llevar a cabo la experiencia, son los siguiente:
+De los dispositivos disponibles, los utilizados para llevar a cabo la experiencia, son los siguientes:
 ## LED
 Corresponde a un diodo, un semiconductor unidireccional que cuando es atravesado por una corriente eléctrica en un sentido (de positivo a negativo) emite una luz.
 ## Sensor ultrasónico HC-SR04
@@ -32,6 +32,8 @@ El circuito a ensamblar corresponde a un conjunto que opere a un actuador a trav
 
 
 ![Diagrama del conjunto sensor-motor con LED y pulsador](https://scontent.flim5-4.fna.fbcdn.net/v/t1.15752-9/73475217_835788556824576_7455355831857446912_n.png?_nc_cat=106&_nc_oc=AQmSnpCQmwzuYcnNKLmZhIBJfxprb_8ucxPIC2XhA4y6IP8c80EQEALacnWv4O1kmos&_nc_ht=scontent.flim5-4.fna&oh=98e8443f4ec850807d1df83a021dea15&oe=5E5E1A70)
+
+_Diagrama del conjunto motor-sensor con LED y pulsador._
 # Código para el funcionamiento del circuito
 <pre><code>long dis;
 long tiem;
