@@ -19,8 +19,11 @@ En síntesis, un actuador es un dispositivo que efectúa una orden, y un sensor 
 
 De los dispositivos disponibles, los utilizados para llevar a cabo la experiencia, son los siguiente:
 ## LED
+Corresponde a un diodo, un semiconductor unidireccional que cuando es atravesado por una corriente eléctrica en un sentido (de positivo a negativo) emite una luz.
 ## Sensor ultrasónico HC-SR04
+Corresponde a un sensor que emite una señal sónica inaudible, que entrega como información el tiempo que transcurre entre el tiempo de ida de la señal, y el tiempo de regreso, de modo que dentro del rango de operación del sensor, puede utilizarse para determinar la posición de un objeto en función utilizando como datos la velocidad del sonido en las condiciones del ensayo, y el intervalo de tiempo.
 
+Este sensor tiene un rango de sensibilidad cercana a los 3 [mm] que puede variar de acuerdo a la calidad entregada por el fabricante, y funciona en un rango cónico que se abre en 15° y de 2 hasta 400 [cm] de distancia máxima desde el sensor. Funciona con una corriente de 15 [mA] y 5 [Vcc].
 ## Motor de corriente continua 
 
 # Circuito a construir
