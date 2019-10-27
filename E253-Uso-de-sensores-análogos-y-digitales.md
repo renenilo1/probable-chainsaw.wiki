@@ -35,6 +35,11 @@ El circuito a ensamblar corresponde a un conjunto que opere a un actuador a trav
 
 _Diagrama del conjunto motor-sensor con LED y pulsador._
 # Código para el funcionamiento del circuito
+El código en cuestión para el sensor cuenta con la identificación de las entradas y salidas de las señales de sonido emitidas por el mismo sensor, pero la real dificultad al momento de escribir el código para el uso del sensor, es que requiere de una reinterpretación de la información entregada por el sensor, de modo que pueda dársele sentido a la información desplegada en patalla. 
+
+Ésta reinterpretación consiste en la conversión del tiempo entre intervalos de medición a distancia de recorrida por la señal; esta señal se interpreta a través del cálculo de velocidad media, que consiste en una distancia recorrida dividida por el tiempo que tarda en recorrerse, para hacer uso de la fórmula hay que considerar la velocidad del sonido como un aproximado de 340 [m/s] y una consideración para darle sentido físico a la información, es que el tiempo entre intervalos es el tiempo que tarda la señal en realizar una ida y una vuelta, de modo que en teoría recorre dos veces la distancia desde el sensor hasta la posición de modo que en la ecuación debe ser dividida a la mitad.
+
+Ya que el sensor hc-sr04 realiza una lectura cada 1,47 mili segundos, si se aplica la igual de velocidad del sonido correspondiente, se tiene que distancia = 340 x 1,47 = 341 milímetros, distancia que sería recorrida de ida y vuelta, por lo que la distancia real al objeto sera la mitad que corresponde a un valor final de 170 milímetros, factor que se utiliza para determinar la posición a través de las mediciones.
 <pre><code>long dis;
 long tiem;
 int led1 = 11;
