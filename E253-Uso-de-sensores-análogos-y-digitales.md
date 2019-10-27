@@ -62,6 +62,10 @@ Serial.println("LA DISTANCIA MEDIDA ES:");
 Serial.println(dis);
 Serial.println("cm");
 delay(500);
-}<\code><\pre>
+}</code></pre>
+
+[Código del sensor de posición en repositorio.](https://github.com/renenilo1/probable-chainsaw/blob/master/sensorUltrasonicoHC-SR04.ino)
+
 # Dificultades y eventualidades 
+La dificultad principal debido a la naturaleza del circuito es el ajuste del voltaje de alimentación al circuito, ya que al considerarse la alimentación del sensor y el motor al mismo tiempo, la diferencia de voltaje generada es muy pequeña como para poner en marcha el motor, y gracias al LED instalado en el circuito es que se puede apreciar que efectivamente la diferencia de voltaje es mínima, ya que emite una luz tenue casi imperceptible bajo la iluminación de una habitación. Otro factor sigue siendo el no tener dominio pleno del lenguaje de programación C++, lo que limita el uso de los dispositivos lo que pueda ser encontrado en repositorios de dominio público.
 # Conclusiones
